@@ -52,7 +52,7 @@
     "prettier": "^3.6.2",
     "publint": "^0.3.16",
     "tsdown": "^0.15.9",
-    "turbo": "^2.5.8",
+    "turbo": "2.11.14",
     "typescript": "^5.8.2",
     "typia": "^9.7.2",
     "vitest": "^4.0.16"

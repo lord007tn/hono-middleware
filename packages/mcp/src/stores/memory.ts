@@ -1,4 +1,6 @@
+// @ts-types="@modelcontextprotocol/sdk/server/streamableHttp"
 import type { EventStore } from '@modelcontextprotocol/sdk/server/streamableHttp.js'
+// @ts-types="@modelcontextprotocol/sdk/types"
 import type { JSONRPCMessage } from '@modelcontextprotocol/sdk/types.js'
 
 export type MemoryEventStoreOptions = {

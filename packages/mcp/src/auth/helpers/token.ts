@@ -1,3 +1,4 @@
+// @ts-types="@modelcontextprotocol/sdk/server/auth/errors"
 import {
   InvalidGrantError,
   InvalidRequestError,
@@ -5,6 +6,7 @@ import {
   ServerError,
   UnsupportedGrantTypeError,
 } from '@modelcontextprotocol/sdk/server/auth/errors.js'
+// @ts-types="@modelcontextprotocol/sdk/server/auth/provider"
 import type { OAuthServerProvider } from '@modelcontextprotocol/sdk/server/auth/provider.js'
 import type { MiddlewareHandler } from 'hono'
 import { verifyChallenge } from 'pkce-challenge'

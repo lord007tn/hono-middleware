@@ -1,9 +1,12 @@
+// @ts-types="@modelcontextprotocol/sdk/server/auth/errors"
 import {
   InvalidRequestError,
   OAuthError,
   ServerError,
 } from '@modelcontextprotocol/sdk/server/auth/errors.js'
+// @ts-types="@modelcontextprotocol/sdk/server/auth/provider"
 import type { OAuthServerProvider } from '@modelcontextprotocol/sdk/server/auth/provider.js'
+// @ts-types="@modelcontextprotocol/sdk/shared/auth"
 import { OAuthTokenRevocationRequestSchema } from '@modelcontextprotocol/sdk/shared/auth.js'
 import type { MiddlewareHandler } from 'hono'
 import type { ClientAuthenticationEnv } from '../middleware/client-auth'

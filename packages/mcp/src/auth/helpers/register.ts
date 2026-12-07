@@ -1,10 +1,14 @@
+// @ts-types="@modelcontextprotocol/sdk/server/auth/clients"
 import type { OAuthRegisteredClientsStore } from '@modelcontextprotocol/sdk/server/auth/clients.js'
+// @ts-types="@modelcontextprotocol/sdk/server/auth/errors"
 import {
   InvalidClientMetadataError,
   OAuthError,
   ServerError,
 } from '@modelcontextprotocol/sdk/server/auth/errors.js'
+// @ts-types="@modelcontextprotocol/sdk/shared/auth"
 import type { OAuthClientInformationFull } from '@modelcontextprotocol/sdk/shared/auth.js'
+// @ts-types="@modelcontextprotocol/sdk/shared/auth"
 import { OAuthClientMetadataSchema } from '@modelcontextprotocol/sdk/shared/auth.js'
 import type { MiddlewareHandler } from 'hono'
 

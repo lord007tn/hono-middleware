@@ -2,18 +2,23 @@
  * @module
  * MCP HTTP Streaming Helper for Hono.
  */
+// @ts-types="@modelcontextprotocol/sdk/server/auth/types"
 import type { AuthInfo } from '@modelcontextprotocol/sdk/server/auth/types.js'
+// @ts-types="@modelcontextprotocol/sdk/server/streamableHttp"
 import type {
   EventStore,
   StreamableHTTPServerTransportOptions,
 } from '@modelcontextprotocol/sdk/server/streamableHttp.js'
+// @ts-types="@modelcontextprotocol/sdk/shared/transport"
 import type { Transport } from '@modelcontextprotocol/sdk/shared/transport.js'
+// @ts-types="@modelcontextprotocol/sdk/types"
 import type {
   JSONRPCMessage,
   MessageExtraInfo,
   RequestId,
   RequestInfo,
 } from '@modelcontextprotocol/sdk/types.js'
+// @ts-types="@modelcontextprotocol/sdk/types"
 import {
   DEFAULT_NEGOTIATED_PROTOCOL_VERSION,
   ErrorCode,

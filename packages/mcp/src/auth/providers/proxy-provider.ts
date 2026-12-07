@@ -1,26 +1,26 @@
-// @ts-types="@modelcontextprotocol/sdk/server/auth/clients"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/clients"
 import type { OAuthRegisteredClientsStore } from '@modelcontextprotocol/sdk/server/auth/clients.js'
-// @ts-types="@modelcontextprotocol/sdk/server/auth/errors"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/errors"
 import { ServerError } from '@modelcontextprotocol/sdk/server/auth/errors.js'
-// @ts-types="@modelcontextprotocol/sdk/server/auth/provider"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/provider"
 import type {
   AuthorizationParams,
   OAuthServerProvider,
 } from '@modelcontextprotocol/sdk/server/auth/provider.js'
-// @ts-types="@modelcontextprotocol/sdk/server/auth/types"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/types"
 import type { AuthInfo } from '@modelcontextprotocol/sdk/server/auth/types.js'
-// @ts-types="@modelcontextprotocol/sdk/shared/auth"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/shared/auth"
 import type {
   OAuthClientInformationFull,
   OAuthTokenRevocationRequest,
   OAuthTokens,
 } from '@modelcontextprotocol/sdk/shared/auth.js'
-// @ts-types="@modelcontextprotocol/sdk/shared/auth"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/shared/auth"
 import {
   OAuthClientInformationFullSchema,
   OAuthTokensSchema,
 } from '@modelcontextprotocol/sdk/shared/auth.js'
-// @ts-types="@modelcontextprotocol/sdk/shared/transport"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/shared/transport"
 import type { FetchLike } from '@modelcontextprotocol/sdk/shared/transport.js'
 import type { Context } from 'hono'
 

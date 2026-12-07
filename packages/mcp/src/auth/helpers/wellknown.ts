@@ -1,4 +1,4 @@
-// @ts-types="@modelcontextprotocol/sdk/shared/auth"
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/shared/auth"
 import type {
   OAuthMetadata,
   OAuthProtectedResourceMetadata,

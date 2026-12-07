@@ -84,8 +84,17 @@ jobs:
       - run: yarn test --coverage --project @hono/${{ matrix.package }}
         id: test
         if: ${{ matrix.package != 'eslint-config' && matrix.package != 'qwik-city' && matrix.package != 'react-compat' }}
+      - uses: actions/upload-artifact@v5
+        if: steps.test.outcome == 'success'
+        with:
+          name: coverage-${{ matrix.package }}
+          path: ./coverage
+          if-no-files-found: error
+          retention-days: 7
       - uses: codecov/codecov-action@v5
-        if: ${{ matrix.package != 'eslint-config' && matrix.package != 'qwik-city' && matrix.package != 'react-compat' }}
+        if: steps.test.outcome == 'success' && (github.repository == 'honojs/middleware' || env.CODECOV_TOKEN != '')
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         with:
           fail_ci_if_error: true
           directory: ./coverage

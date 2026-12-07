@@ -1,5 +1,8 @@
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/errors"
 import { TooManyRequestsError } from '@modelcontextprotocol/sdk/server/auth/errors.js'
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/provider"
 import type { OAuthServerProvider } from '@modelcontextprotocol/sdk/server/auth/provider.js'
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/shared/auth"
 import type { OAuthMetadata } from '@modelcontextprotocol/sdk/shared/auth.js'
 import type { Env, MiddlewareHandler, Schema } from 'hono'
 import { Hono } from 'hono'

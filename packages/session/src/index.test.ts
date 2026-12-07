@@ -14,6 +14,7 @@ const {
   encrypt,
   getSetCookie,
   getEncryptionKey,
+  now,
   offset,
   recent,
   secret,
@@ -380,7 +381,7 @@ describe('session.get() with storage', () => {
     expect(sessionCookie?.payload.iat).toBeGreaterThan(recent)
     expect(sessionCookie?.payload.sid).not.toStrictEqual(sid)
     expect(getSpy).toHaveBeenCalledWith(sid)
-    expect(setSpy).not.toBeCalled()
+    expect(setSpy).not.toHaveBeenCalled()
     expect(storage.size).toBe(0)
   })
 
@@ -748,7 +749,14 @@ describe('options.duration.absolute', () => {
     expect(sessionCookie?.payload.sid).not.toStrictEqual(sid)
   })
 
-  it('updates the cookie Max-Age attribute when refreshing an expired session', async () => {
+  it('updates the cookie Max-Age attribute when refreshing an expired session', async ({
+    onTestFinished,
+  }) => {
+    vi.setSystemTime(now * 1000)
+    onTestFinished(() => {
+      vi.useRealTimers()
+    })
+
     const newSub = 'new-subject'
     refresh.mockResolvedValue({ sub: newSub })
     const expiredSession = { ...session.payload, exp: recent, iat: recent }

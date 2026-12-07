@@ -1,3 +1,4 @@
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/errors"
 import {
   InvalidClientError,
   InvalidRequestError,
@@ -5,6 +6,7 @@ import {
   OAuthError,
   ServerError,
 } from '@modelcontextprotocol/sdk/server/auth/errors.js'
+// @ts-types="npm:@modelcontextprotocol/sdk@^1.25.1/server/auth/provider"
 import type { OAuthServerProvider } from '@modelcontextprotocol/sdk/server/auth/provider.js'
 import type { MiddlewareHandler } from 'hono'
 import * as z from 'zod/v4'

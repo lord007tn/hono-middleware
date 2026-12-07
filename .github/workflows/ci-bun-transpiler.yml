@@ -20,7 +20,16 @@ jobs:
       - run: yarn workspaces focus hono-middleware @hono/bun-transpiler
       - run: yarn turbo --filter @hono/bun-transpiler build
       - run: yarn workspace @hono/bun-transpiler test --coverage --coverage-reporter lcov
+      - uses: actions/upload-artifact@v5
+        with:
+          name: coverage-bun-transpiler
+          path: ./packages/bun-transpiler/coverage
+          if-no-files-found: error
+          retention-days: 7
       - uses: codecov/codecov-action@v5
+        if: github.repository == 'honojs/middleware' || env.CODECOV_TOKEN != ''
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         with:
           fail_ci_if_error: true
           directory: ./packages/bun-transpiler/coverage
